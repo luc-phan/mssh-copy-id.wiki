@@ -21,8 +21,6 @@ dist/mssh-copy-id-0.0.1-1.noarch.rpm
 ## Test RPM :
 
 ```
-$ cat /etc/centos-release
-CentOS Linux release 7.1.1503 (Core)
 $ ls mssh-copy-id-0.0.1-1.noarch.rpm
 mssh-copy-id-0.0.1-1.noarch.rpm
 $ sudo yum install mssh-copy-id-0.0.1-1.noarch.rpm
